@@ -43,6 +43,18 @@ C:\Program Files (x86)\AdoptOpenJDK\jdk-13.0.1.9-hotspot>bin\jimage.exe info lib
 
 # Pattern Changes of Note
 
+## ~`0x0001d000` - Start of 'table'?  Appears to be u32s
+
+```
+0001cfe0: 00 00 00 00 00 00 00 00 09 8C FF FF 00 00 00 00    ................
+0001cff0: 00 00 00 00 08 8C FF FF 94 01 00 01 01 00 00 00    ................ <-- at least one signed value
+0001d000: 11 00 00 00 26 00 00 00 3B 00 00 00 50 00 00 00    ....&...;...P... <-- unsigned from here on out?
+0001d010: 65 00 00 00 7B 00 00 00 91 00 00 00 A7 00 00 00    e...{.......'...
+0001d020: BC 00 00 00 D1 00 00 00 E7 00 00 00 FD 00 00 00    <...Q...g...}...
+0001d030: 13 01 00 00 26 01 00 00 3C 01 00 00 4C 01 00 00    ....&...<...L...
+...
+```
+
 ## `0x000cfc70` (851,056) - Start of strings
 
 * Null terminated
