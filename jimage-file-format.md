@@ -40,3 +40,25 @@ C:\Program Files (x86)\AdoptOpenJDK\jdk-13.0.1.9-hotspot>bin\jimage.exe info lib
 | `24` | 4 | `0x00000000` = 0 
 | `28` | 4 | `0x00000000` = 0
 | `2C` | 4 | `0xFFFFFFFF` = -1
+
+# Pattern Changes of Note
+
+## `0x000cfc70` (851,056) - Start of strings
+
+* Null terminated
+* No length prefixes
+
+```
+000cfc50: 8F 7E 39 06 76 00 09 02 59 12 07 AE 14 1A 07 B2    .~9.v...Y......2
+000cfc60: 45 20 01 2B 06 8F 05 FD 39 03 8D 00 00 00 00 00    E..+...}9.......
+000cfc70: 63 6C 61 73 73 00 6A 61 76 61 2E 62 61 73 65 00    class.java.base.
+000cfc80: 6D 6F 64 75 6C 65 2D 69 6E 66 6F 00 6A 61 76 61    module-info.java
+```
+
+## `0x0016de8e` (‭1,498,766‬) - First `.class` (CAFEBABE `J~:>` signature)
+
+```
+0016de80: 00 2F 70 61 63 6B 61 67 65 73 00 00 00 00 CA FE    ./packages....J~
+0016de90: BA BE 00 00 00 39 02 22 01 00 0B 6D 6F 64 75 6C    :>...9."...modul
+0016dea0: 65 2D 69 6E 66 6F 07 00 01 01 00 10 6D 6F 64 75    e-info......modu
+```
