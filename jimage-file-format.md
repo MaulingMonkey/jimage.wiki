@@ -47,6 +47,7 @@ C:\Program Files (x86)\AdoptOpenJDK\jdk-13.0.1.9-hotspot>bin\jimage.exe info lib
 
 * Null terminated
 * No length prefixes
+* `file offset = 29 + 8*29688 + 613523`
 
 ```
 000cfc50: 8F 7E 39 06 76 00 09 02 59 12 07 AE 14 1A 07 B2    .~9.v...Y......2
@@ -56,6 +57,8 @@ C:\Program Files (x86)\AdoptOpenJDK\jdk-13.0.1.9-hotspot>bin\jimage.exe info lib
 ```
 
 ## `0x0016de8e` (‭1,498,766‬) - First `.class` (CAFEBABE `J~:>` signature)
+
+* `file offset = 28 + 8*29688 + 613523 + 647711`
 
 ```
 0016de80: 00 2F 70 61 63 6B 61 67 65 73 00 00 00 00 CA FE    ./packages....J~
