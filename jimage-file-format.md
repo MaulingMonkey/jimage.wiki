@@ -55,8 +55,9 @@ C:\Program Files (x86)\AdoptOpenJDK\jdk-13.0.1.9-hotspot>bin\jimage.exe info lib
 ...
 ```
 
-## `0x000cfc70` (851,056) - Start of strings
+## `0x000cfc70` (851,056) - Start of 'strings'
 
+* Strings
 * Null terminated
 * No length prefixes
 * `file offset = 29 + 8*29688 + 613523`
@@ -67,6 +68,18 @@ C:\Program Files (x86)\AdoptOpenJDK\jdk-13.0.1.9-hotspot>bin\jimage.exe info lib
 000cfc70: 63 6C 61 73 73 00 6A 61 76 61 2E 62 61 73 65 00    class.java.base.
 000cfc80: 6D 6F 64 75 6C 65 2D 69 6E 66 6F 00 6A 61 76 61    module-info.java
 ```
+
+First few strings:
+* `class`
+* `java.base`
+* `module-info`
+* `java.compiler`
+* `java.datatransfer`
+* `java.desktop`
+* `java.instrument`
+* `java.logging`
+* `java.management`
+* ...
 
 ## `0x0016de8e` (‭1,498,766‬) - First `.class` (CAFEBABE `J~:>` signature)
 
