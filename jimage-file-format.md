@@ -34,7 +34,7 @@ C:\Program Files (x86)\AdoptOpenJDK\jdk-13.0.1.9-hotspot>bin\jimage.exe info lib
 | `10` | 4 | `0x000073F8` = 29,688 = table length
 | `14` | 4 | `0x00095C93` = 613,523 = locations size
 | `18` | 4 | `0x0009E21F` = 647,711 = strings size
-| `1C` | | possible end of header... implicit index size?
+| `1C` | | **possible end of header... implicit index size?**
 | `1C` | 4 | `0xFFFFFFFF` = -1 = ...?
 | `20` | 4 | `0x00000000` = 0
 | `24` | 4 | `0x00000000` = 0 
