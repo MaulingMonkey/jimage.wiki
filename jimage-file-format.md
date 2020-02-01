@@ -50,7 +50,8 @@ C:\Program Files (x86)\AdoptOpenJDK\jdk-13.0.1.9-hotspot>bin\jimage.exe info lib
 ...
 ```
 
-First few values: `[-1, 0, 0, 0, -2, 0, 0, -4, 0, -5, -12, 16777620, 16777626, 16777620, 16777620, -13, 16777620, ...`
+* First few values: `[-1, 0, 0, 0, -2, 0, 0, -4, 0, -5, -12, 0x01000194, 0x0100019A, 0x01000194, 0x01000194, -13, 0x01000194, ...`
+* Perfect hash table uses `0x01000193` as an initial prime, looks like it's then incremented to fix collisions.
 
 ## `0x0001cffc` (118,780) - Start of 'table'?  Appears to be u32s
 
